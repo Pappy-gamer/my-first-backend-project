@@ -1,0 +1,27 @@
+{
+  "name": "my-first-backend-project",
+  "version": "1.0.0",
+  "description": "a tutorial on intro to backend",
+  "homepage": "https://github.com/Pappy-gamer/my-first-backend-project#readme",
+  "bugs": {
+    "url": "https://github.com/Pappy-gamer/my-first-backend-project/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Pappy-gamer/my-first-backend-project.git"
+  },
+  "license": "ISC",
+  "author": "Pappy",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "mongoose": "^9.9.2"
+  }
+}
